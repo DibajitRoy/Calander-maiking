@@ -1,0 +1,67 @@
+*{
+    background-color: beige;
+}
+.hole{
+    width: 500px;
+    margin:10px;
+    padding:10px;
+    border: 5px solid rgb(171, 180, 37)
+    
+    
+}
+.hole img{
+    
+   width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+.cal{
+    display:grid;
+    grid-template-columns: repeat(7,1fr);
+    row-gap: 20px;
+    column-gap: 10px;
+
+
+
+}
+.date-day{
+    background-color: rgb(201, 206, 71);
+    font-weight:bold;
+     height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    
+}
+.friday{
+
+       background-color: rgb(255, 185, 145);
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       font-size: 15px;
+       font-weight: bold;
+       border:5px solid rgb(181, 211, 141)
+
+}      
+
+.day{
+    background-color: rgb(226, 203, 128);
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+    border:5px solid rgb(181, 211, 141)
+    
+
+    
+   
+
+  
+   
+}
